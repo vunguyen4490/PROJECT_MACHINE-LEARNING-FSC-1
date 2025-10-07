@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nhận dạng Sản phẩm</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            text-align: center;
+            margin-top: 50px;
+            background-color: #f0f0f0;
+            color: #333;
+        }
+        #container {
+            max-width: 500px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        #image-upload {
+            margin-top: 20px;
+        }
+        #image-preview {
+            max-width: 300px;
+            margin-top: 20px;
+            border-radius: 5px;
+        }
+        #result-container {
+            margin-top: 20px;
+            font-size: 1.2em;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <h1>Đây là sản phẩm gì? 🤔</h1>
+        <p>Hãy tải lên một hình ảnh để mô hình dự đoán.</p>
+
+        <input type="file" id="image-upload" accept="image/*">
+        <br>
+        <img id="image-preview" src="" alt="Xem trước ảnh"/>
+        <div id="result-container"></div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest/dist/tf.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@latest/dist/teachablemachine-image.min.js"></script>
+
+    <script src="script.js"></script>
+</body>
+</html>
